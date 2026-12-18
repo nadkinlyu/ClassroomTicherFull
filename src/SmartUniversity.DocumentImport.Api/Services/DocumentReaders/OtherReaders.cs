@@ -98,6 +98,18 @@ public sealed class XlsxDocumentReader : IDocumentReader
             }
         }
 
+        if (slots.Count > 0)
+        {
+            var maxColumn = slots.Keys.Max(key => key.Column);
+            foreach (var existingRow in slots.Keys.Select(key => key.Row).Distinct().ToList())
+            {
+                for (var column = 0; column <= maxColumn; column++)
+                {
+                    slots.TryAdd((existingRow, column), new Slot());
+                }
+            }
+        }
+
         var table = new DocumentTable { PageNumber = pageNumber };
         foreach (var rowNumber in slots.Keys.Select(x => x.Row).Distinct().Order())
         {

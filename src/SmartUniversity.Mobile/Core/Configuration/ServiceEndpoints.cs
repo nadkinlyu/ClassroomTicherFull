@@ -7,6 +7,7 @@ public static class ServiceNames
     public const string DocumentImport = "DocumentImport";
     public const string Elibrary = "Elibrary";
     public const string Science = "Science";
+    public const string SchedulePlanning = "SchedulePlanning";
 }
 
 public interface IServiceEndpoints
@@ -44,11 +45,15 @@ public sealed class ServiceEndpoints : IServiceEndpoints
         const string schedule = "http://10.0.2.2:5081/";
         const string documentImport = "http://10.0.2.2:5082/";
         const string science = "http://10.0.2.2:5083/";
+        const string schedulePlanning = "http://10.0.2.2:5084/";
+        const string elibrary = "http://10.0.2.2:5085/";
 #else
         const string identity = "http://localhost:5080/";
         const string schedule = "http://localhost:5081/";
         const string documentImport = "http://localhost:5082/";
         const string science = "http://localhost:5083/";
+        const string schedulePlanning = "http://localhost:5084/";
+        const string elibrary = "http://localhost:5085/";
 #endif
 
         return new ServiceEndpoints(new Dictionary<string, string>
@@ -56,8 +61,9 @@ public sealed class ServiceEndpoints : IServiceEndpoints
             [ServiceNames.Identity] = identity,
             [ServiceNames.Schedule] = schedule,
             [ServiceNames.DocumentImport] = documentImport,
-            [ServiceNames.Elibrary] = identity,
-            [ServiceNames.Science] = science
+            [ServiceNames.Elibrary] = elibrary,
+            [ServiceNames.Science] = science,
+            [ServiceNames.SchedulePlanning] = schedulePlanning
         });
     }
 

@@ -81,7 +81,8 @@ public partial class HomeViewModel : ObservableObject
     [RelayCommand] private Task OpenScheduleAsync() => Shell.Current.GoToAsync("//main/schedule");
     [RelayCommand] private Task OpenImportAsync() => Shell.Current.GoToAsync("document-import");
     [RelayCommand] private Task OpenScienceAsync() => Shell.Current.GoToAsync("//main/science");
-    [RelayCommand] private Task OpenElibraryAsync() => Shell.Current.GoToAsync("placeholder?title=Интеграция с eLIBRARY");
+    [RelayCommand] private Task OpenElibraryAsync() => Shell.Current.GoToAsync("elibrary");
     [RelayCommand] private Task OpenProfileAsync() => Shell.Current.GoToAsync("//main/profile");
     [RelayCommand] private Task OpenSettingsAsync() => Shell.Current.GoToAsync("settings");
+    [RelayCommand] private Task OpenPlanningAsync() => Shell.Current.GoToAsync("schedule-planning");
 }

@@ -200,6 +200,10 @@ public sealed class ImportProcessor(
         {
             db.ImportWarnings.Add(JobWarning(job.Id, "Teacher", "Занятия этого преподавателя не найдены."));
         }
+        else if (entities.Count > 100)
+        {
+            db.ImportWarnings.Add(JobWarning(job.Id, "Parser", "Занятий этого преподавателя больше 100. Schedule принимает не больше 100 строк в одном пакете: перед отправкой оставьте не больше 100."));
+        }
 
         job.Status = JobStatuses.Ready;
         job.Stage = "Проверка результатов";
@@ -221,7 +225,7 @@ public sealed class ImportProcessor(
         var duplicates = new HashSet<Guid>();
         foreach (var lesson in lessons.OrderBy(x => x.LessonDate).ThenBy(x => x.StartTime))
         {
-            var key = $"{lesson.LessonDate:yyyy-MM-dd}|{lesson.StartTime}|{lesson.Subject}|{lesson.Groups}";
+            var key = $"{lesson.LessonDate:yyyy-MM-dd}|{lesson.PairNumber}|{lesson.StartTime}|{lesson.Subject}|{lesson.Groups}|{lesson.Comment}";
             if (!seen.Add(key))
             {
                 duplicates.Add(lesson.Id);

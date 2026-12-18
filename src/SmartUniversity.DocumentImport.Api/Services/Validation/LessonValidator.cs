@@ -26,9 +26,9 @@ public static class LessonValidator
         {
             list.Add(("Time", "Время окончания должно быть позже начала.", "Error"));
         }
-        else if (lesson.StartTime is null || lesson.EndTime is null)
+        else if ((lesson.StartTime is null || lesson.EndTime is null) && lesson.PairNumber is null)
         {
-            list.Add(("Time", "Не указано время занятия.", "Warning"));
+            list.Add(("Time", "Не указаны время занятия и номер пары.", "Warning"));
         }
 
         if (string.IsNullOrWhiteSpace(lesson.Groups)) list.Add(("Group", "Не указана учебная группа.", "Warning"));

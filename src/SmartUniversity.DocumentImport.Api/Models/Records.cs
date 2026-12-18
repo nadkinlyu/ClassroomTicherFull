@@ -165,11 +165,7 @@ public static class SpellingKinds
 
 public static class TemplateTypes
 {
-    public const string Dated = "Dated";
-    public const string Weekly = "Weekly";
-    public const string Parity = "Parity";
-    public const string ColumnGroups = "ColumnGroups";
-    public const string Session = "Session";
+    public const string FacultySession = "FacultySession";
 
-    public static readonly string[] All = [Dated, Weekly, Parity, ColumnGroups, Session];
+    public static readonly string[] All = [FacultySession];
 }

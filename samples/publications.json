@@ -1,0 +1,2022 @@
+[
+    {
+        "externalId":  "elib-0001",
+        "title":  "Демонстрационная публикация 1",
+        "alternativeTitle":  null,
+        "year":  2001,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  "2",
+        "issue":  "2",
+        "pagesFrom":  "3",
+        "pagesTo":  "10",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.1",
+        "edn":  "EDN00001",
+        "language":  "ru",
+        "citationCount":  1,
+        "abstract":  "Краткое описание публикации 1",
+        "keywords":  "наука; демо; публикация 1",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=1"
+    },
+    {
+        "externalId":  "elib-0002",
+        "title":  "Демонстрационная публикация 2",
+        "alternativeTitle":  null,
+        "year":  2002,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  "3",
+        "issue":  "3",
+        "pagesFrom":  "6",
+        "pagesTo":  "13",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.2",
+        "edn":  "EDN00002",
+        "language":  "ru",
+        "citationCount":  2,
+        "abstract":  "Краткое описание публикации 2",
+        "keywords":  "наука; демо; публикация 2",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=2"
+    },
+    {
+        "externalId":  "elib-0003",
+        "title":  "Демонстрационная публикация 3",
+        "alternativeTitle":  null,
+        "year":  2003,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  "4",
+        "issue":  "4",
+        "pagesFrom":  "9",
+        "pagesTo":  "16",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.3",
+        "edn":  "EDN00003",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 3",
+        "keywords":  "наука; демо; публикация 3",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=3"
+    },
+    {
+        "externalId":  "elib-0004",
+        "title":  "Демонстрационная публикация 4",
+        "alternativeTitle":  null,
+        "year":  2004,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 5",
+        "volume":  null,
+        "issue":  "5",
+        "pagesFrom":  "12",
+        "pagesTo":  "19",
+        "publisher":  null,
+        "city":  null,
+        "doi":  null,
+        "edn":  "EDN00004",
+        "language":  "ru",
+        "citationCount":  4,
+        "abstract":  "Краткое описание публикации 4",
+        "keywords":  "наука; демо; публикация 4",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=4"
+    },
+    {
+        "externalId":  "elib-0005",
+        "title":  "Демонстрационная публикация 5",
+        "alternativeTitle":  null,
+        "year":  2005,
+        "publicationType":  "Article",
+        "journal":  "Журнал 6",
+        "volume":  "6",
+        "issue":  null,
+        "pagesFrom":  "15",
+        "pagesTo":  "22",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.5",
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  5,
+        "abstract":  "Краткое описание публикации 5",
+        "keywords":  "наука; демо; публикация 5",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=5"
+    },
+    {
+        "externalId":  "elib-0006",
+        "title":  "Демонстрационная публикация 6",
+        "alternativeTitle":  null,
+        "year":  2006,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  "7",
+        "issue":  "1",
+        "pagesFrom":  "18",
+        "pagesTo":  "25",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.6",
+        "edn":  "EDN00006",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 6",
+        "keywords":  "наука; демо; публикация 6",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  null
+    },
+    {
+        "externalId":  "elib-0007",
+        "title":  "Демонстрационная публикация 7",
+        "alternativeTitle":  "Demo publication 7",
+        "year":  2007,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  "8",
+        "issue":  "2",
+        "pagesFrom":  "21",
+        "pagesTo":  "28",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.7",
+        "edn":  "EDN00007",
+        "language":  "en",
+        "citationCount":  7,
+        "abstract":  "Краткое описание публикации 7",
+        "keywords":  "наука; демо; публикация 7",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=7"
+    },
+    {
+        "externalId":  "elib-0008",
+        "title":  "Демонстрационная публикация 8",
+        "alternativeTitle":  null,
+        "year":  2008,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  null,
+        "issue":  "3",
+        "pagesFrom":  "24",
+        "pagesTo":  "31",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  null,
+        "edn":  "EDN00008",
+        "language":  "ru",
+        "citationCount":  8,
+        "abstract":  "Краткое описание публикации 8",
+        "keywords":  "наука; демо; публикация 8",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=8"
+    },
+    {
+        "externalId":  "elib-0009",
+        "title":  "Демонстрационная публикация 9",
+        "alternativeTitle":  null,
+        "year":  2009,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 1",
+        "volume":  "10",
+        "issue":  "4",
+        "pagesFrom":  "27",
+        "pagesTo":  "34",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.9",
+        "edn":  "EDN00009",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 9",
+        "keywords":  "наука; демо; публикация 9",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=9"
+    },
+    {
+        "externalId":  "elib-0010",
+        "title":  "Демонстрационная публикация 10",
+        "alternativeTitle":  null,
+        "year":  2010,
+        "publicationType":  "Article",
+        "journal":  "Журнал 2",
+        "volume":  "11",
+        "issue":  null,
+        "pagesFrom":  "30",
+        "pagesTo":  "37",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.10",
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  10,
+        "abstract":  "Краткое описание публикации 10",
+        "keywords":  "наука; демо; публикация 10",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=10"
+    },
+    {
+        "externalId":  "elib-0011",
+        "title":  "Демонстрационная публикация 11",
+        "alternativeTitle":  null,
+        "year":  2011,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  "12",
+        "issue":  "6",
+        "pagesFrom":  "33",
+        "pagesTo":  "40",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.11",
+        "edn":  "EDN00011",
+        "language":  "ru",
+        "citationCount":  11,
+        "abstract":  "Краткое описание публикации 11",
+        "keywords":  "наука; демо; публикация 11",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=11"
+    },
+    {
+        "externalId":  "elib-0012",
+        "title":  "Демонстрационная публикация 12",
+        "alternativeTitle":  null,
+        "year":  2012,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  null,
+        "issue":  "1",
+        "pagesFrom":  "36",
+        "pagesTo":  "43",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  null,
+        "edn":  "EDN00012",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 12",
+        "keywords":  "наука; демо; публикация 12",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  null
+    },
+    {
+        "externalId":  "elib-0013",
+        "title":  "Демонстрационная публикация 13",
+        "alternativeTitle":  null,
+        "year":  2013,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  "2",
+        "issue":  "2",
+        "pagesFrom":  "39",
+        "pagesTo":  "46",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.13",
+        "edn":  "EDN00013",
+        "language":  "ru",
+        "citationCount":  13,
+        "abstract":  "Краткое описание публикации 13",
+        "keywords":  "наука; демо; публикация 13",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=13"
+    },
+    {
+        "externalId":  "elib-0014",
+        "title":  "Демонстрационная публикация 14",
+        "alternativeTitle":  "Demo publication 14",
+        "year":  2014,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 6",
+        "volume":  "3",
+        "issue":  "3",
+        "pagesFrom":  "42",
+        "pagesTo":  "49",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.14",
+        "edn":  "EDN00014",
+        "language":  "en",
+        "citationCount":  14,
+        "abstract":  "Краткое описание публикации 14",
+        "keywords":  "наука; демо; публикация 14",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=14"
+    },
+    {
+        "externalId":  "elib-0015",
+        "title":  "Демонстрационная публикация 15",
+        "alternativeTitle":  null,
+        "year":  2015,
+        "publicationType":  "Article",
+        "journal":  "Журнал 7",
+        "volume":  "4",
+        "issue":  null,
+        "pagesFrom":  "45",
+        "pagesTo":  "52",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.15",
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 15",
+        "keywords":  "наука; демо; публикация 15",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=15"
+    },
+    {
+        "externalId":  "elib-0016",
+        "title":  "Демонстрационная публикация 16",
+        "alternativeTitle":  null,
+        "year":  2016,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  null,
+        "issue":  "5",
+        "pagesFrom":  "48",
+        "pagesTo":  "55",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  null,
+        "edn":  "EDN00016",
+        "language":  "ru",
+        "citationCount":  16,
+        "abstract":  "Краткое описание публикации 16",
+        "keywords":  "наука; демо; публикация 16",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=16"
+    },
+    {
+        "externalId":  "elib-0017",
+        "title":  "Демонстрационная публикация 17",
+        "alternativeTitle":  null,
+        "year":  2017,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  "6",
+        "issue":  "6",
+        "pagesFrom":  "51",
+        "pagesTo":  "58",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.17",
+        "edn":  "EDN00017",
+        "language":  "ru",
+        "citationCount":  0,
+        "abstract":  "Краткое описание публикации 17",
+        "keywords":  "наука; демо; публикация 17",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=17"
+    },
+    {
+        "externalId":  "elib-0018",
+        "title":  "Демонстрационная публикация 18",
+        "alternativeTitle":  null,
+        "year":  2018,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  "7",
+        "issue":  "1",
+        "pagesFrom":  "54",
+        "pagesTo":  "61",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.18",
+        "edn":  "EDN00018",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 18",
+        "keywords":  "наука; демо; публикация 18",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  null
+    },
+    {
+        "externalId":  "elib-0019",
+        "title":  "Демонстрационная публикация 19",
+        "alternativeTitle":  null,
+        "year":  2019,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 2",
+        "volume":  "8",
+        "issue":  "2",
+        "pagesFrom":  "57",
+        "pagesTo":  "64",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.19",
+        "edn":  "EDN00019",
+        "language":  "ru",
+        "citationCount":  2,
+        "abstract":  "Краткое описание публикации 19",
+        "keywords":  "наука; демо; публикация 19",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=19"
+    },
+    {
+        "externalId":  "elib-0020",
+        "title":  "Демонстрационная публикация 20",
+        "alternativeTitle":  null,
+        "year":  2020,
+        "publicationType":  "Article",
+        "journal":  "Журнал 3",
+        "volume":  null,
+        "issue":  null,
+        "pagesFrom":  "60",
+        "pagesTo":  "67",
+        "publisher":  null,
+        "city":  null,
+        "doi":  null,
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  3,
+        "abstract":  "Краткое описание публикации 20",
+        "keywords":  "наука; демо; публикация 20",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=20"
+    },
+    {
+        "externalId":  "elib-0021",
+        "title":  "Демонстрационная публикация 21",
+        "alternativeTitle":  "Demo publication 21",
+        "year":  2021,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  "10",
+        "issue":  "4",
+        "pagesFrom":  "63",
+        "pagesTo":  "70",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.21",
+        "edn":  "EDN00021",
+        "language":  "en",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 21",
+        "keywords":  "наука; демо; публикация 21",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=21"
+    },
+    {
+        "externalId":  "elib-0022",
+        "title":  "Демонстрационная публикация 22",
+        "alternativeTitle":  null,
+        "year":  2022,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  "11",
+        "issue":  "5",
+        "pagesFrom":  "66",
+        "pagesTo":  "73",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.22",
+        "edn":  "EDN00022",
+        "language":  "ru",
+        "citationCount":  5,
+        "abstract":  "Краткое описание публикации 22",
+        "keywords":  "наука; демо; публикация 22",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=22"
+    },
+    {
+        "externalId":  "elib-0023",
+        "title":  "Демонстрационная публикация 23",
+        "alternativeTitle":  null,
+        "year":  2023,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  "12",
+        "issue":  "6",
+        "pagesFrom":  "69",
+        "pagesTo":  "76",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.23",
+        "edn":  "EDN00023",
+        "language":  "ru",
+        "citationCount":  6,
+        "abstract":  "Краткое описание публикации 23",
+        "keywords":  "наука; демо; публикация 23",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=23"
+    },
+    {
+        "externalId":  "elib-0024",
+        "title":  "Демонстрационная публикация 24",
+        "alternativeTitle":  null,
+        "year":  2024,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 7",
+        "volume":  null,
+        "issue":  "1",
+        "pagesFrom":  "72",
+        "pagesTo":  "79",
+        "publisher":  null,
+        "city":  null,
+        "doi":  null,
+        "edn":  "EDN00024",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 24",
+        "keywords":  "наука; демо; публикация 24",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  null
+    },
+    {
+        "externalId":  "elib-0025",
+        "title":  "Демонстрационная публикация 25",
+        "alternativeTitle":  null,
+        "year":  2000,
+        "publicationType":  "Article",
+        "journal":  "Журнал 8",
+        "volume":  "2",
+        "issue":  null,
+        "pagesFrom":  "75",
+        "pagesTo":  "82",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.25",
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  8,
+        "abstract":  "Краткое описание публикации 25",
+        "keywords":  "наука; демо; публикация 25",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=25"
+    },
+    {
+        "externalId":  "elib-0026",
+        "title":  "Демонстрационная публикация 26",
+        "alternativeTitle":  null,
+        "year":  2001,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  "3",
+        "issue":  "3",
+        "pagesFrom":  "78",
+        "pagesTo":  "85",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.26",
+        "edn":  "EDN00026",
+        "language":  "ru",
+        "citationCount":  9,
+        "abstract":  "Краткое описание публикации 26",
+        "keywords":  "наука; демо; публикация 26",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=26"
+    },
+    {
+        "externalId":  "elib-0027",
+        "title":  "Демонстрационная публикация 27",
+        "alternativeTitle":  null,
+        "year":  2002,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  "4",
+        "issue":  "4",
+        "pagesFrom":  "81",
+        "pagesTo":  "88",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.27",
+        "edn":  "EDN00027",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 27",
+        "keywords":  "наука; демо; публикация 27",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=27"
+    },
+    {
+        "externalId":  "elib-0028",
+        "title":  "Демонстрационная публикация 28",
+        "alternativeTitle":  "Demo publication 28",
+        "year":  2003,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  null,
+        "issue":  "5",
+        "pagesFrom":  "84",
+        "pagesTo":  "91",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  null,
+        "edn":  "EDN00028",
+        "language":  "en",
+        "citationCount":  11,
+        "abstract":  "Краткое описание публикации 28",
+        "keywords":  "наука; демо; публикация 28",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=28"
+    },
+    {
+        "externalId":  "elib-0029",
+        "title":  "Демонстрационная публикация 29",
+        "alternativeTitle":  null,
+        "year":  2004,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 3",
+        "volume":  "6",
+        "issue":  "6",
+        "pagesFrom":  "87",
+        "pagesTo":  "94",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.29",
+        "edn":  "EDN00029",
+        "language":  "ru",
+        "citationCount":  12,
+        "abstract":  "Краткое описание публикации 29",
+        "keywords":  "наука; демо; публикация 29",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=29"
+    },
+    {
+        "externalId":  "elib-0030",
+        "title":  "Демонстрационная публикация 30",
+        "alternativeTitle":  null,
+        "year":  2005,
+        "publicationType":  "Article",
+        "journal":  "Журнал 4",
+        "volume":  "7",
+        "issue":  null,
+        "pagesFrom":  "90",
+        "pagesTo":  "97",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.30",
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 30",
+        "keywords":  "наука; демо; публикация 30",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  null
+    },
+    {
+        "externalId":  "elib-0031",
+        "title":  "Демонстрационная публикация 31",
+        "alternativeTitle":  null,
+        "year":  2006,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  "8",
+        "issue":  "2",
+        "pagesFrom":  "93",
+        "pagesTo":  "100",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.31",
+        "edn":  "EDN00031",
+        "language":  "ru",
+        "citationCount":  14,
+        "abstract":  "Краткое описание публикации 31",
+        "keywords":  "наука; демо; публикация 31",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=31"
+    },
+    {
+        "externalId":  "elib-0032",
+        "title":  "Демонстрационная публикация 32",
+        "alternativeTitle":  null,
+        "year":  2007,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  null,
+        "issue":  "3",
+        "pagesFrom":  "96",
+        "pagesTo":  "103",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  null,
+        "edn":  "EDN00032",
+        "language":  "ru",
+        "citationCount":  15,
+        "abstract":  "Краткое описание публикации 32",
+        "keywords":  "наука; демо; публикация 32",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=32"
+    },
+    {
+        "externalId":  "elib-0033",
+        "title":  "Демонстрационная публикация 33",
+        "alternativeTitle":  null,
+        "year":  2008,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  "10",
+        "issue":  "4",
+        "pagesFrom":  "99",
+        "pagesTo":  "106",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.33",
+        "edn":  "EDN00033",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 33",
+        "keywords":  "наука; демо; публикация 33",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=33"
+    },
+    {
+        "externalId":  "elib-0034",
+        "title":  "Демонстрационная публикация 34",
+        "alternativeTitle":  null,
+        "year":  2009,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 8",
+        "volume":  "11",
+        "issue":  "5",
+        "pagesFrom":  "102",
+        "pagesTo":  "109",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.34",
+        "edn":  "EDN00034",
+        "language":  "ru",
+        "citationCount":  0,
+        "abstract":  "Краткое описание публикации 34",
+        "keywords":  "наука; демо; публикация 34",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=34"
+    },
+    {
+        "externalId":  "elib-0035",
+        "title":  "Демонстрационная публикация 35",
+        "alternativeTitle":  "Demo publication 35",
+        "year":  2010,
+        "publicationType":  "Article",
+        "journal":  "Журнал 9",
+        "volume":  "12",
+        "issue":  null,
+        "pagesFrom":  "105",
+        "pagesTo":  "112",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.35",
+        "edn":  null,
+        "language":  "en",
+        "citationCount":  1,
+        "abstract":  "Краткое описание публикации 35",
+        "keywords":  "наука; демо; публикация 35",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=35"
+    },
+    {
+        "externalId":  "elib-0036",
+        "title":  "Демонстрационная публикация 36",
+        "alternativeTitle":  null,
+        "year":  2011,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  null,
+        "issue":  "1",
+        "pagesFrom":  "108",
+        "pagesTo":  "115",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  null,
+        "edn":  "EDN00036",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 36",
+        "keywords":  "наука; демо; публикация 36",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  null
+    },
+    {
+        "externalId":  "elib-0037",
+        "title":  "Демонстрационная публикация 37",
+        "alternativeTitle":  null,
+        "year":  2012,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  "2",
+        "issue":  "2",
+        "pagesFrom":  "111",
+        "pagesTo":  "118",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.37",
+        "edn":  "EDN00037",
+        "language":  "ru",
+        "citationCount":  3,
+        "abstract":  "Краткое описание публикации 37",
+        "keywords":  "наука; демо; публикация 37",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=37"
+    },
+    {
+        "externalId":  "elib-0038",
+        "title":  "Демонстрационная публикация 38",
+        "alternativeTitle":  null,
+        "year":  2013,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  "3",
+        "issue":  "3",
+        "pagesFrom":  "114",
+        "pagesTo":  "121",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.38",
+        "edn":  "EDN00038",
+        "language":  "ru",
+        "citationCount":  4,
+        "abstract":  "Краткое описание публикации 38",
+        "keywords":  "наука; демо; публикация 38",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=38"
+    },
+    {
+        "externalId":  "elib-0039",
+        "title":  "Демонстрационная публикация 39",
+        "alternativeTitle":  null,
+        "year":  2014,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 4",
+        "volume":  "4",
+        "issue":  "4",
+        "pagesFrom":  "117",
+        "pagesTo":  "124",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.39",
+        "edn":  "EDN00039",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 39",
+        "keywords":  "наука; демо; публикация 39",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=39"
+    },
+    {
+        "externalId":  "elib-0040",
+        "title":  "Демонстрационная публикация 40",
+        "alternativeTitle":  null,
+        "year":  2015,
+        "publicationType":  "Article",
+        "journal":  "Журнал 5",
+        "volume":  null,
+        "issue":  null,
+        "pagesFrom":  "120",
+        "pagesTo":  "127",
+        "publisher":  null,
+        "city":  null,
+        "doi":  null,
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  6,
+        "abstract":  "Краткое описание публикации 40",
+        "keywords":  "наука; демо; публикация 40",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=40"
+    },
+    {
+        "externalId":  "elib-0041",
+        "title":  "Демонстрационная публикация 41",
+        "alternativeTitle":  null,
+        "year":  2016,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  "6",
+        "issue":  "6",
+        "pagesFrom":  "123",
+        "pagesTo":  "130",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.41",
+        "edn":  "EDN00041",
+        "language":  "ru",
+        "citationCount":  7,
+        "abstract":  "Краткое описание публикации 41",
+        "keywords":  "наука; демо; публикация 41",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=41"
+    },
+    {
+        "externalId":  "elib-0042",
+        "title":  "Демонстрационная публикация 42",
+        "alternativeTitle":  "Demo publication 42",
+        "year":  2017,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  "7",
+        "issue":  "1",
+        "pagesFrom":  "126",
+        "pagesTo":  "133",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.42",
+        "edn":  "EDN00042",
+        "language":  "en",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 42",
+        "keywords":  "наука; демо; публикация 42",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  null
+    },
+    {
+        "externalId":  "elib-0043",
+        "title":  "Демонстрационная публикация 43",
+        "alternativeTitle":  null,
+        "year":  2018,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  "8",
+        "issue":  "2",
+        "pagesFrom":  "129",
+        "pagesTo":  "136",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.43",
+        "edn":  "EDN00043",
+        "language":  "ru",
+        "citationCount":  9,
+        "abstract":  "Краткое описание публикации 43",
+        "keywords":  "наука; демо; публикация 43",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=43"
+    },
+    {
+        "externalId":  "elib-0044",
+        "title":  "Демонстрационная публикация 44",
+        "alternativeTitle":  null,
+        "year":  2019,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 9",
+        "volume":  null,
+        "issue":  "3",
+        "pagesFrom":  "132",
+        "pagesTo":  "139",
+        "publisher":  null,
+        "city":  null,
+        "doi":  null,
+        "edn":  "EDN00044",
+        "language":  "ru",
+        "citationCount":  10,
+        "abstract":  "Краткое описание публикации 44",
+        "keywords":  "наука; демо; публикация 44",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=44"
+    },
+    {
+        "externalId":  "elib-0045",
+        "title":  "Демонстрационная публикация 45",
+        "alternativeTitle":  null,
+        "year":  2020,
+        "publicationType":  "Article",
+        "journal":  "Журнал 1",
+        "volume":  "10",
+        "issue":  null,
+        "pagesFrom":  "135",
+        "pagesTo":  "142",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.45",
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 45",
+        "keywords":  "наука; демо; публикация 45",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=45"
+    },
+    {
+        "externalId":  "elib-0046",
+        "title":  "Демонстрационная публикация 46",
+        "alternativeTitle":  null,
+        "year":  2021,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  "11",
+        "issue":  "5",
+        "pagesFrom":  "138",
+        "pagesTo":  "145",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.46",
+        "edn":  "EDN00046",
+        "language":  "ru",
+        "citationCount":  12,
+        "abstract":  "Краткое описание публикации 46",
+        "keywords":  "наука; демо; публикация 46",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=46"
+    },
+    {
+        "externalId":  "elib-0047",
+        "title":  "Демонстрационная публикация 47",
+        "alternativeTitle":  null,
+        "year":  2022,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  "12",
+        "issue":  "6",
+        "pagesFrom":  "141",
+        "pagesTo":  "148",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.47",
+        "edn":  "EDN00047",
+        "language":  "ru",
+        "citationCount":  13,
+        "abstract":  "Краткое описание публикации 47",
+        "keywords":  "наука; демо; публикация 47",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=47"
+    },
+    {
+        "externalId":  "elib-0048",
+        "title":  "Демонстрационная публикация 48",
+        "alternativeTitle":  null,
+        "year":  2023,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  null,
+        "issue":  "1",
+        "pagesFrom":  "144",
+        "pagesTo":  "151",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  null,
+        "edn":  "EDN00048",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 48",
+        "keywords":  "наука; демо; публикация 48",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  null
+    },
+    {
+        "externalId":  "elib-0049",
+        "title":  "Демонстрационная публикация 49",
+        "alternativeTitle":  "Demo publication 49",
+        "year":  2024,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 5",
+        "volume":  "2",
+        "issue":  "2",
+        "pagesFrom":  "147",
+        "pagesTo":  "154",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.49",
+        "edn":  "EDN00049",
+        "language":  "en",
+        "citationCount":  15,
+        "abstract":  "Краткое описание публикации 49",
+        "keywords":  "наука; демо; публикация 49",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=49"
+    },
+    {
+        "externalId":  "elib-0050",
+        "title":  "Демонстрационная публикация 50",
+        "alternativeTitle":  null,
+        "year":  2000,
+        "publicationType":  "Article",
+        "journal":  "Журнал 6",
+        "volume":  "3",
+        "issue":  null,
+        "pagesFrom":  "150",
+        "pagesTo":  "157",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.50",
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  16,
+        "abstract":  "Краткое описание публикации 50",
+        "keywords":  "наука; демо; публикация 50",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=50"
+    },
+    {
+        "externalId":  "elib-0051",
+        "title":  "Демонстрационная публикация 51",
+        "alternativeTitle":  null,
+        "year":  2001,
+        "publicationType":  "Monograph",
+        "journal":  null,
+        "volume":  "4",
+        "issue":  "4",
+        "pagesFrom":  "153",
+        "pagesTo":  "160",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.51",
+        "edn":  "EDN00051",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 51",
+        "keywords":  "наука; демо; публикация 51",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=51"
+    },
+    {
+        "externalId":  "elib-0052",
+        "title":  "Демонстрационная публикация 52",
+        "alternativeTitle":  null,
+        "year":  2002,
+        "publicationType":  "Textbook",
+        "journal":  null,
+        "volume":  null,
+        "issue":  "5",
+        "pagesFrom":  "156",
+        "pagesTo":  "163",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  null,
+        "edn":  "EDN00052",
+        "language":  "ru",
+        "citationCount":  1,
+        "abstract":  "Краткое описание публикации 52",
+        "keywords":  "наука; демо; публикация 52",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=52"
+    },
+    {
+        "externalId":  "elib-0053",
+        "title":  "Демонстрационная публикация 53",
+        "alternativeTitle":  null,
+        "year":  2003,
+        "publicationType":  "StudyGuide",
+        "journal":  null,
+        "volume":  "6",
+        "issue":  "6",
+        "pagesFrom":  "159",
+        "pagesTo":  "166",
+        "publisher":  "Издательство ПГУ",
+        "city":  "Тирасполь",
+        "doi":  "10.1000/demo.53",
+        "edn":  "EDN00053",
+        "language":  "ru",
+        "citationCount":  2,
+        "abstract":  "Краткое описание публикации 53",
+        "keywords":  "наука; демо; публикация 53",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=53"
+    },
+    {
+        "externalId":  "elib-0054",
+        "title":  "Демонстрационная публикация 54",
+        "alternativeTitle":  null,
+        "year":  2004,
+        "publicationType":  "Conference",
+        "journal":  "Журнал 1",
+        "volume":  "7",
+        "issue":  "1",
+        "pagesFrom":  "162",
+        "pagesTo":  "169",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.54",
+        "edn":  "EDN00054",
+        "language":  "ru",
+        "citationCount":  null,
+        "abstract":  "Краткое описание публикации 54",
+        "keywords":  "наука; демо; публикация 54",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Петров Пётр Петрович",
+                            "authorOrder":  2
+                        }
+                    ],
+        "indexing":  [
+                         {
+                             "status":  "Confirmed",
+                             "source":  "Mock",
+                             "type":  "RINC"
+                         }
+                     ],
+        "url":  null
+    },
+    {
+        "externalId":  "elib-0055",
+        "title":  "Демонстрационная публикация 55",
+        "alternativeTitle":  null,
+        "year":  2005,
+        "publicationType":  "Article",
+        "journal":  "Журнал 2",
+        "volume":  "8",
+        "issue":  null,
+        "pagesFrom":  "165",
+        "pagesTo":  "172",
+        "publisher":  null,
+        "city":  null,
+        "doi":  "10.1000/demo.55",
+        "edn":  null,
+        "language":  "ru",
+        "citationCount":  4,
+        "abstract":  "Краткое описание публикации 55",
+        "keywords":  "наука; демо; публикация 55",
+        "authors":  [
+                        {
+                            "spinCode":  "1234-5678",
+                            "fullName":  "Иванов Иван Иванович",
+                            "authorOrder":  1,
+                            "elibraryAuthorId":  "12345678"
+                        },
+                        {
+                            "fullName":  "Сидорова Анна Сергеевна",
+                            "authorOrder":  3
+                        }
+                    ],
+        "indexing":  [
+
+                     ],
+        "url":  "https://elibrary.ru/item.asp?id=55"
+    }
+]

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<publications>
+  <publication>
+    <externalId>xml-1</externalId>
+    <title>XML демо статья</title>
+    <year>2022</year>
+    <publicationType>Article</publicationType>
+    <journal>Журнал XML</journal>
+    <doi>10.1000/xml.1</doi>
+    <author><fullName>Иванов Иван Иванович</fullName></author>
+  </publication>
+  <publication>
+    <id>xml-2</id>
+    <title>XML демо доклад</title>
+    <year>2021</year>
+    <type>Conference</type>
+    <author><name>Петров Пётр Петрович</name></author>
+  </publication>
+</publications>

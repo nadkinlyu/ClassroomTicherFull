@@ -27,27 +27,27 @@ public sealed class ApiTests
     {
         await using var factory = new DocumentImportFactory();
         var client = TestTokens.Client(factory, null);
-        using var content = DocxContent(SampleDocuments.DatedDocx());
+        using var content = DocxContent(SampleDocuments.FacultyDocx());
         var response = await client.PostAsync("/api/documents/upload", content);
         Assert.Equal(HttpStatusCode.Unauthorized, response.StatusCode);
     }
 
     [Fact]
-    public async Task Dated_docx_is_recognized_edited_confirmed_and_sent_without_a_teacher_id()
+    public async Task Faculty_docx_is_recognized_edited_confirmed_and_sent_without_a_teacher_id()
     {
         await using var factory = new DocumentImportFactory();
         var client = TestTokens.Client(factory, "teacher-a");
-        var uploaded = await UploadAsync(client, SampleDocuments.DatedDocx(), "dates.docx");
+        var uploaded = await UploadAsync(client, SampleDocuments.FacultyDocx(), "session.docx");
         var job = await StartAsync(client, uploaded, template: null, from: null, to: null);
         await ProcessAsync(factory, job);
         var result = await client.GetFromJsonAsync<ResultBody>("/api/import/result/" + job, Json);
         Assert.NotNull(result);
         Assert.Equal("Ready", result.Job.Status);
-        Assert.Equal("Dated", result.Job.TemplateType);
+        Assert.Equal("FacultySession", result.Job.TemplateType);
         Assert.Equal(2, result.Lessons.Count);
         Assert.All(result.Lessons, lesson => Assert.Equal("Exact", lesson.TeacherMatch));
         Assert.All(result.Lessons, lesson => Assert.Equal("Recognized", lesson.RecognitionStatus));
-        Assert.Contains(result.Lessons, lesson => lesson.Subject == "Управление проектами" && lesson.LessonDate == "2026-12-15");
+        Assert.Contains(result.Lessons, lesson => lesson.Subject == "WEB программирование (back-end)" && lesson.LessonDate == "2026-12-07");
 
         var edited = result.Lessons[0];
         var update = await client.PutAsJsonAsync("/api/import/result/" + job, new
@@ -57,12 +57,12 @@ public sealed class ApiTests
                 new
                 {
                     id = edited.Id,
-                    subject = "Управление проектами (правка)",
-                    lessonDate = "2026-12-15",
+                    subject = "WEB программирование (back-end)",
+                    lessonDate = "2026-12-07",
                     startTime = "09:40",
                     endTime = "11:10",
                     lessonType = "Лабораторная",
-                    groups = new[] { "РИУПО-31" },
+                    groups = new[] { "ЭФ25ВР68УР1" },
                     classroom = "305",
                     isConfirmed = true
                 }
@@ -99,7 +99,7 @@ public sealed class ApiTests
         await using var factory = new DocumentImportFactory();
         factory.Schedule.Unavailable = true;
         var client = TestTokens.Client(factory, "teacher-a");
-        var uploaded = await UploadAsync(client, SampleDocuments.DatedDocx(), "dates.docx");
+        var uploaded = await UploadAsync(client, SampleDocuments.FacultyDocx(), "session.docx");
         var job = await StartAsync(client, uploaded, null, null, null);
         await ProcessAsync(factory, job);
         var confirm = await client.PostAsJsonAsync("/api/import/confirm/" + job, new { confirmRecognized = true });
@@ -123,7 +123,7 @@ public sealed class ApiTests
         await using var factory = new DocumentImportFactory();
         var owner = TestTokens.Client(factory, "teacher-a");
         var other = TestTokens.Client(factory, "teacher-b");
-        var bytes = SampleDocuments.WeeklyDocx();
+        var bytes = SampleDocuments.FacultyDocx();
         var first = await UploadAsync(owner, bytes, "week.docx");
         using var duplicate = DocxContent(bytes, "week.docx");
         var again = await owner.PostAsync("/api/documents/upload", duplicate);
@@ -159,20 +159,43 @@ public sealed class ApiTests
     }
 
     [Fact]
-    public async Task Xlsx_dated_table_is_recognized_like_docx()
+    public async Task Xlsx_faculty_table_is_recognized_like_docx()
     {
         await using var factory = new DocumentImportFactory();
         var client = TestTokens.Client(factory, "teacher-a");
-        var uploaded = await UploadAsync(client, SampleDocuments.DatedXlsx(), "dates.xlsx");
+        var uploaded = await UploadAsync(client, SampleDocuments.FacultyXlsx(), "session.xlsx");
         var job = await StartAsync(client, uploaded, template: null, from: null, to: null);
         await ProcessAsync(factory, job);
         var result = await client.GetFromJsonAsync<ResultBody>("/api/import/result/" + job, Json);
         Assert.NotNull(result);
         Assert.Equal("Ready", result.Job.Status);
-        Assert.Equal("Dated", result.Job.TemplateType);
+        Assert.Equal("FacultySession", result.Job.TemplateType);
         Assert.Equal(2, result.Lessons.Count);
         Assert.All(result.Lessons, lesson => Assert.Equal("Exact", lesson.TeacherMatch));
-        Assert.Contains(result.Lessons, lesson => lesson.Subject == "Базы данных" && lesson.LessonDate == "2026-12-15");
+        Assert.Contains(result.Lessons, lesson => lesson.Subject == "WEB программирование (back-end)" && lesson.LessonDate == "2026-12-08");
+    }
+
+    [Fact]
+    public async Task Real_faculty_file_keeps_only_the_profile_lessons()
+    {
+        await using var factory = new DocumentImportFactory();
+        var client = TestTokens.Client(factory, "teacher-a");
+        var bytes = File.ReadAllBytes(Path.Combine(AppContext.BaseDirectory, "Fixtures", "faculty-session.docx"));
+        var uploaded = await UploadAsync(client, bytes, "расписание.docx");
+        var job = await StartAsync(client, uploaded, template: "FacultySession", from: null, to: null);
+        await ProcessAsync(factory, job);
+        var result = await client.GetFromJsonAsync<ResultBody>("/api/import/result/" + job, Json);
+        Assert.NotNull(result);
+        Assert.Equal("Ready", result.Job.Status);
+        Assert.Equal("FacultySession", result.Job.TemplateType);
+        Assert.Equal(45, result.Lessons.Count);
+        var recognized = result.Lessons.Where(lesson => lesson.RecognitionStatus == "Recognized").ToList();
+        Assert.Equal(44, recognized.Count);
+        Assert.All(recognized, lesson => Assert.Equal("Exact", lesson.TeacherMatch));
+        var review = Assert.Single(result.Lessons, lesson => lesson.RecognitionStatus == "NeedsReview");
+        Assert.Equal("WEB программирование (back-end)", review.Subject);
+        Assert.Equal("None", review.TeacherMatch);
+        Assert.Contains(result.Lessons, lesson => lesson.Subject == "WEB программирование (back-end)" && lesson.LessonDate == "2026-12-26");
     }
 
     [Fact]

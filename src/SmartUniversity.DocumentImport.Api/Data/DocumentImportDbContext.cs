@@ -87,45 +87,9 @@ public sealed class DocumentImportDbContext(DbContextOptions<DocumentImportDbCon
             new RecognitionTemplate
             {
                 Id = 1,
-                Name = "Даты",
-                Description = "Занятия на конкретные календарные даты. Пустая ячейка даты наследует дату объединённой ячейки.",
-                ParserType = TemplateTypes.Dated,
-                Configuration = "{}",
-                IsActive = true
-            },
-            new RecognitionTemplate
-            {
-                Id = 2,
-                Name = "Неделя",
-                Description = "Дни недели без календарных дат. Период задаёт пользователь при запуске.",
-                ParserType = TemplateTypes.Weekly,
-                Configuration = "{}",
-                IsActive = true
-            },
-            new RecognitionTemplate
-            {
-                Id = 3,
-                Name = "Числитель и знаменатель",
-                Description = "Чередование недель от даты AcademicWeekStart сервиса Schedule, не от чётности календарной недели.",
-                ParserType = TemplateTypes.Parity,
-                Configuration = "{}",
-                IsActive = true
-            },
-            new RecognitionTemplate
-            {
-                Id = 4,
-                Name = "Группы по столбцам",
-                Description = "Каждый столбец заголовка — учебная группа, в ячейке предмет, вид, преподаватель и аудитория.",
-                ParserType = TemplateTypes.ColumnGroups,
-                Configuration = "{}",
-                IsActive = true
-            },
-            new RecognitionTemplate
-            {
-                Id = 5,
-                Name = "Сессия",
-                Description = "Экзамены, зачёты и консультации на конкретные даты.",
-                ParserType = TemplateTypes.Session,
+                Name = "Сессия факультета",
+                Description = "Постоянный бланк учебно-экзаменационной сессии: день и дата, номер пары, для каждой группы колонки предмета и аудитории.",
+                ParserType = TemplateTypes.FacultySession,
                 Configuration = "{}",
                 IsActive = true
             });

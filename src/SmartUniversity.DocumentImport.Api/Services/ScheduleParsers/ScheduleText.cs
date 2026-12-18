@@ -12,6 +12,23 @@ public static class ScheduleText
         ["сентября"] = 9, ["октября"] = 10, ["ноября"] = 11, ["декабря"] = 12
     };
 
+    private static readonly Regex DateToken = new(@"(?<!\d)(\d{1,2})\.(\d{1,2})\.(\d{4})", RegexOptions.CultureInvariant);
+    private static readonly Regex FacultyGroup = new(@"[А-ЯЁA-Z]{2}\d{2}[А-ЯЁA-Z]{2}\d{2}[А-ЯЁA-Z]{1,8}\d+", RegexOptions.CultureInvariant);
+    private static readonly Regex TypeToken = new(@"\((лк|пр|лб|п)\)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+    private static readonly Regex SubgroupToken = new(@"(\d)\s*подгруппа", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+    private static readonly Regex RankPrefix = new(
+        @"^(?:(?:ст|старш(?:ий)?)\.?\s*)?(?:преп(?:одаватель)?|доц(?:ент)?|проф(?:ессор)?|асс(?:истент)?)\.?\s+",
+        RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+    private static readonly Regex TeacherLine = new(@"^\p{Lu}[\p{L}\-]{1,}\s+\p{Lu}\.?\s*\p{Lu}\.?$", RegexOptions.CultureInvariant);
+    private static readonly Regex PlaceToken = new(@"(\d{1,4})\s*(?:[/\\]\s*)?к\.?\s*(\d+)", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+    private static readonly (string Norm, string Type, string? Note)[] AssessmentMarkers =
+    [
+        ("зачет с оценкой", "Зачёт с оценкой", "Зачёт с оценкой"),
+        ("защита курсовых работ", "Защита курсовых работ", "Защита курсовых работ"),
+        ("экзамен", "Экзамен", null),
+        ("зачет", "Зачёт", "Зачёт")
+    ];
+
     public static string Norm(string? value)
     {
         if (string.IsNullOrWhiteSpace(value))
@@ -37,7 +54,24 @@ public static class ScheduleText
             return false;
         }
 
-        var source = text.Trim();
+        var source = text.Trim().Replace('\u00A0', ' ');
+        var dated = DateToken.Match(source);
+        if (dated.Success
+            && int.TryParse(dated.Groups[1].Value, out var numericDay)
+            && int.TryParse(dated.Groups[2].Value, out var numericMonth)
+            && int.TryParse(dated.Groups[3].Value, out var numericYear))
+        {
+            try
+            {
+                date = new DateOnly(numericYear, numericMonth, numericDay);
+                return true;
+            }
+            catch (ArgumentOutOfRangeException)
+            {
+                date = default;
+            }
+        }
+
         foreach (var token in source.Split([' ', '\n', '\t', ','], StringSplitOptions.RemoveEmptyEntries))
         {
             if (DateOnly.TryParseExact(token, ["dd.MM.yyyy", "d.M.yyyy", "dd.MM.yy", "d.M.yy", "yyyy-MM-dd"], CultureInfo.InvariantCulture, DateTimeStyles.None, out date))
@@ -62,7 +96,7 @@ public static class ScheduleText
                 date = new DateOnly(year < 100 ? 2000 + year : year, month, day);
                 return true;
             }
-            catch
+            catch (ArgumentOutOfRangeException)
             {
                 return false;
             }
@@ -129,68 +163,135 @@ public static class ScheduleText
         return null;
     }
 
-    public static string? HeaderKind(string? text)
+    public static bool TryFacultyGroup(string? text, out string code)
     {
-        var n = Norm(text);
-        if (n.Length == 0)
-        {
-            return null;
-        }
-
-        if (n is "дата" or "число" or "date") return "date";
-        if (n is "день" or "день недели" or "day") return "day";
-        if (n.Contains("пар", StringComparison.Ordinal) || n is "номер" or "pair") return "pair";
-        if (n.Contains("время", StringComparison.Ordinal) || n is "time") return "time";
-        if (n.Contains("дисциплин", StringComparison.Ordinal) || n.Contains("предмет", StringComparison.Ordinal) || n is "subject") return "subject";
-        if (n.Contains("вид", StringComparison.Ordinal) || n is "тип" or "type") return "type";
-        if (n.Contains("групп", StringComparison.Ordinal) || n is "group") return "group";
-        if (n.Contains("аудитор", StringComparison.Ordinal) || n is "ауд" or "кабинет" or "room") return "room";
-        if (n.Contains("корпус", StringComparison.Ordinal) || n is "building") return "building";
-        if (n.Contains("преподав", StringComparison.Ordinal) || n is "фио" or "teacher") return "teacher";
-        if (n.Contains("числ", StringComparison.Ordinal) || n is "numerator") return "numerator";
-        if (n.Contains("знам", StringComparison.Ordinal) || n is "denominator") return "denominator";
-        return null;
-    }
-
-    public static bool IsGroupCode(string? text)
-    {
+        code = string.Empty;
         if (string.IsNullOrWhiteSpace(text))
         {
             return false;
         }
 
-        return Regex.IsMatch(text.Trim(), @"^[\p{L}]{1,12}-?\d{1,3}[\p{L}]?$");
+        var compact = Regex.Replace(text.Replace('\u00A0', ' '), @"\s+", string.Empty);
+        var match = FacultyGroup.Match(compact);
+        if (!match.Success)
+        {
+            return false;
+        }
+
+        code = match.Value.ToUpperInvariant();
+        return true;
     }
 
-    public static List<string> Groups(string? text)
+    public static bool TryFacultyLesson(string? text, out FacultyLesson lesson)
     {
+        lesson = default;
         if (string.IsNullOrWhiteSpace(text))
         {
-            return [];
+            return false;
         }
 
-        return text.Split([',', ';', '\n'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
-            .Where(x => x.Length is > 0 and <= 40)
-            .Distinct(StringComparer.OrdinalIgnoreCase)
-            .Take(20)
-            .ToList();
+        var lines = text.Replace('\u00A0', ' ').Replace('\r', '\n')
+            .Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+        if (lines.Length == 0)
+        {
+            return false;
+        }
+
+        var firstNorm = Norm(lines[0]);
+        foreach (var marker in AssessmentMarkers)
+        {
+            if (!firstNorm.StartsWith(marker.Norm, StringComparison.Ordinal))
+            {
+                continue;
+            }
+
+            var rest = CutNormPrefix(lines[0], marker.Norm);
+            var subjectParts = new List<string>();
+            if (rest.Length > 0)
+            {
+                subjectParts.Add(rest);
+            }
+
+            string? teacher = null;
+            for (var i = 1; i < lines.Length; i++)
+            {
+                if (IsTeacherLine(lines[i]))
+                {
+                    teacher = lines[i].Trim();
+                }
+                else if (lines[i].Length > 0)
+                {
+                    subjectParts.Add(lines[i].Trim());
+                }
+            }
+
+            var subject = Collapse(string.Join(' ', subjectParts));
+            if (subject.Length == 0)
+            {
+                return false;
+            }
+
+            lesson = new FacultyLesson(subject, marker.Type, teacher, null, marker.Note);
+            return true;
+        }
+
+        var typeMatch = TypeToken.Match(text);
+        var subgroupMatch = SubgroupToken.Match(text);
+        string? lessonType = typeMatch.Success ? TypeName(typeMatch.Groups[1].Value) : null;
+        string? subgroup = subgroupMatch.Success ? subgroupMatch.Groups[1].Value : null;
+        string? teacherLine = null;
+        var bits = new List<string>();
+        foreach (var line in lines)
+        {
+            if (IsTeacherLine(line))
+            {
+                teacherLine = line.Trim();
+                continue;
+            }
+
+            var cleaned = Collapse(SubgroupToken.Replace(TypeToken.Replace(line, " "), " "));
+            if (cleaned.Length > 0)
+            {
+                bits.Add(cleaned);
+            }
+        }
+
+        var plainSubject = Collapse(string.Join(' ', bits)).Trim(' ', '-', '/', ',');
+        if (plainSubject.Length == 0)
+        {
+            return false;
+        }
+
+        lesson = new FacultyLesson(plainSubject, lessonType, teacherLine, subgroup, null);
+        return true;
     }
 
-    public static (string? Room, string? Building) SplitRoom(string? text)
+    public static void ReadPlace(string? text, out string? room, out string? building, out bool remote)
     {
+        room = null;
+        building = null;
+        remote = false;
         if (string.IsNullOrWhiteSpace(text))
         {
-            return (null, null);
+            return;
         }
 
-        var source = text.Trim();
-        var match = Regex.Match(source, @"^(?:корпус|к)\.?\s*(\d+)\s*[,/-]\s*(\d+\w*)$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
-        if (match.Success)
+        var source = text.Replace('\u00A0', ' ').Trim();
+        if (Regex.IsMatch(source, @"^д\.?$", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant))
         {
-            return (match.Groups[2].Value, "Корпус " + match.Groups[1].Value);
+            room = "Д";
+            remote = true;
+            return;
         }
 
-        return (source, null);
+        var match = PlaceToken.Match(source);
+        if (!match.Success)
+        {
+            return;
+        }
+
+        room = match.Groups[1].Value;
+        building = "Корпус " + match.Groups[2].Value;
     }
 
     public static string? LessonType(string? text)
@@ -201,11 +302,14 @@ public static class ScheduleText
             return null;
         }
 
-        if (n.Contains("лекц", StringComparison.Ordinal) || n.Contains("lecture", StringComparison.Ordinal)) return "Лекция";
-        if (n.Contains("практ", StringComparison.Ordinal) || n.Contains("practice", StringComparison.Ordinal)) return "Практика";
-        if (n.Contains("лаб", StringComparison.Ordinal) || n.Contains("laboratory", StringComparison.Ordinal)) return "Лабораторная";
+        if (n.Contains("лекц", StringComparison.Ordinal) || n is "лк" || n.Contains("lecture", StringComparison.Ordinal)) return "Лекция";
+        if (n.Contains("практ", StringComparison.Ordinal) || n is "пр" or "п" || n.Contains("practice", StringComparison.Ordinal)) return "Практика";
+        if (n.Contains("лаб", StringComparison.Ordinal) || n is "лб" || n.Contains("laboratory", StringComparison.Ordinal)) return "Лабораторная";
         if (n.Contains("консульт", StringComparison.Ordinal)) return "Консультация";
-        if (n.Contains("экзам", StringComparison.Ordinal) || n.Contains("зачет", StringComparison.Ordinal) || n.Contains("зачёт", StringComparison.Ordinal)) return "Экзамен";
+        if (n.Contains("экзам", StringComparison.Ordinal)) return "Экзамен";
+        if (n.Contains("зачет с оценкой", StringComparison.Ordinal)) return "Зачёт с оценкой";
+        if (n.Contains("зачет", StringComparison.Ordinal)) return "Зачёт";
+        if (n.Contains("защита курсовых", StringComparison.Ordinal)) return "Защита курсовых работ";
         return text!.Trim();
     }
 
@@ -219,34 +323,12 @@ public static class ScheduleText
             "Лабораторная" => "Laboratory",
             "Консультация" => "Consultation",
             "Экзамен" => "Exam",
+            "Зачёт" => "Other",
+            "Зачёт с оценкой" => "Other",
+            "Защита курсовых работ" => "Other",
             null => null,
             _ => "Other"
         };
-    }
-
-    public static bool IsExamWord(string? text)
-    {
-        var n = Norm(text);
-        return n.Contains("экзам", StringComparison.Ordinal)
-            || n.Contains("зачет", StringComparison.Ordinal)
-            || n.Contains("консульт", StringComparison.Ordinal);
-    }
-
-    public static int WeekIndex(DateOnly origin, DateOnly date)
-    {
-        var delta = date.DayNumber - origin.DayNumber;
-        return delta >= 0 ? delta / 7 : -((-delta + 6) / 7);
-    }
-
-    public static bool IsNumeratorWeek(DateOnly origin, DateOnly date)
-    {
-        var mod = WeekIndex(origin, date) % 2;
-        if (mod < 0)
-        {
-            mod += 2;
-        }
-
-        return mod == 0;
     }
 
     public static void ApplyBell(LessonDraft draft, IReadOnlyList<BellPair> bells)
@@ -266,6 +348,52 @@ public static class ScheduleText
         draft.End = bell.EndsAt;
     }
 
+    private static string TypeName(string token) => token.ToLowerInvariant() switch
+    {
+        "лк" => "Лекция",
+        "лб" => "Лабораторная",
+        _ => "Практика"
+    };
+
+    private static bool IsTeacherLine(string line)
+    {
+        var stripped = line.Trim();
+        while (true)
+        {
+            var next = RankPrefix.Replace(stripped, string.Empty, 1).Trim();
+            if (next == stripped)
+            {
+                break;
+            }
+
+            stripped = next;
+        }
+
+        return TeacherLine.IsMatch(stripped);
+    }
+
+    private static string CutNormPrefix(string line, string normPrefix)
+    {
+        for (var i = 1; i <= line.Length; i++)
+        {
+            var current = Norm(line[..i]);
+            if (current == normPrefix)
+            {
+                return line[i..].Trim().TrimStart('/', '—', '-', ':').Trim();
+            }
+
+            if (current.Length > normPrefix.Length)
+            {
+                break;
+            }
+        }
+
+        return line.Trim();
+    }
+
+    private static string Collapse(string value) =>
+        string.Join(' ', value.Split(' ', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries));
+
     private static bool TryClock(string hourText, string minuteText, out TimeOnly time)
     {
         time = default;
@@ -283,6 +411,8 @@ public static class ScheduleText
         return true;
     }
 }
+
+public readonly record struct FacultyLesson(string Subject, string? LessonType, string? Teacher, string? Subgroup, string? Note);
 
 public sealed class BellPair
 {

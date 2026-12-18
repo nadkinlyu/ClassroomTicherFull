@@ -412,46 +412,10 @@ namespace SmartUniversity.DocumentImport.Api.Migrations
                         {
                             Id = 1,
                             Configuration = "{}",
-                            Description = "Занятия на конкретные календарные даты. Пустая ячейка даты наследует дату объединённой ячейки.",
+                            Description = "Постоянный бланк учебно-экзаменационной сессии: день и дата, номер пары, для каждой группы колонки предмета и аудитории.",
                             IsActive = true,
-                            Name = "Даты",
-                            ParserType = "Dated"
-                        },
-                        new
-                        {
-                            Id = 2,
-                            Configuration = "{}",
-                            Description = "Дни недели без календарных дат. Период задаёт пользователь при запуске.",
-                            IsActive = true,
-                            Name = "Неделя",
-                            ParserType = "Weekly"
-                        },
-                        new
-                        {
-                            Id = 3,
-                            Configuration = "{}",
-                            Description = "Чередование недель от даты AcademicWeekStart сервиса Schedule, не от чётности календарной недели.",
-                            IsActive = true,
-                            Name = "Числитель и знаменатель",
-                            ParserType = "Parity"
-                        },
-                        new
-                        {
-                            Id = 4,
-                            Configuration = "{}",
-                            Description = "Каждый столбец заголовка — учебная группа, в ячейке предмет, вид, преподаватель и аудитория.",
-                            IsActive = true,
-                            Name = "Группы по столбцам",
-                            ParserType = "ColumnGroups"
-                        },
-                        new
-                        {
-                            Id = 5,
-                            Configuration = "{}",
-                            Description = "Экзамены, зачёты и консультации на конкретные даты.",
-                            IsActive = true,
-                            Name = "Сессия",
-                            ParserType = "Session"
+                            Name = "Сессия факультета",
+                            ParserType = "FacultySession"
                         });
                 });
 

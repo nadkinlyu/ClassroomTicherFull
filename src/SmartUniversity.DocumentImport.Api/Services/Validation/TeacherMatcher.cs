@@ -23,7 +23,7 @@ public sealed class TeacherMatchResult
 public static class TeacherMatcher
 {
     private static readonly string[] Phrases = ["ст преп", "к т н", "к п н", "д т н", "д п н"];
-    private static readonly string[] Titles = ["доцент", "доц", "профессор", "проф", "преподаватель", "ассистент", "асс", "старший", "phd"];
+    private static readonly string[] Titles = ["доцент", "доц", "профессор", "проф", "преподаватель", "преп", "ассистент", "асс", "старший", "ст", "phd"];
 
     public static TeacherMatchResult Match(string? raw, TeacherCard teacher, IReadOnlyList<TeacherCard> namesakes)
     {
@@ -95,7 +95,7 @@ public static class TeacherMatcher
         var text = ScheduleText.Norm(value);
         foreach (var phrase in Phrases)
         {
-            text = text.Replace(phrase, " ", StringComparison.Ordinal);
+            text = Regex.Replace(text, $@"(?<!\p{{L}}){Regex.Escape(phrase)}(?!\p{{L}})", " ");
         }
 
         var words = text.Split(' ', StringSplitOptions.RemoveEmptyEntries).Where(x => !Titles.Contains(x));

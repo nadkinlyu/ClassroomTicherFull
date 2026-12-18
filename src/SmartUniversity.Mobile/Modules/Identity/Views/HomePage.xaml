@@ -40,13 +40,14 @@
                 </VerticalStackLayout>
             </Border>
 
-            <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto" ColumnSpacing="12" RowSpacing="12">
+            <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto,Auto" ColumnSpacing="12" RowSpacing="12">
                 <Button Grid.Row="0" Grid.Column="0" Text="Моё расписание" Style="{StaticResource ModuleButton}" Command="{Binding OpenScheduleCommand}" />
                 <Button Grid.Row="0" Grid.Column="1" Text="Импорт расписания" Style="{StaticResource ModuleButton}" Command="{Binding OpenImportCommand}" />
                 <Button Grid.Row="1" Grid.Column="0" Text="Научная деятельность" Style="{StaticResource ModuleButton}" Command="{Binding OpenScienceCommand}" />
                 <Button Grid.Row="1" Grid.Column="1" Text="Интеграция с eLIBRARY" Style="{StaticResource ModuleButton}" Command="{Binding OpenElibraryCommand}" />
                 <Button Grid.Row="2" Grid.Column="0" Text="Профиль" Style="{StaticResource ModuleButton}" Command="{Binding OpenProfileCommand}" />
                 <Button Grid.Row="2" Grid.Column="1" Text="Настройки" Style="{StaticResource ModuleButton}" Command="{Binding OpenSettingsCommand}" />
+                <Button Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2" Text="Планирование нагрузки" Style="{StaticResource ModuleButton}" Command="{Binding OpenPlanningCommand}" />
             </Grid>
         </VerticalStackLayout>
     </ScrollView>

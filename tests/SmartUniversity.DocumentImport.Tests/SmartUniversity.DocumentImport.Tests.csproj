@@ -24,4 +24,8 @@
     <ProjectReference Include="..\..\src\SmartUniversity.DocumentImport.Api\SmartUniversity.DocumentImport.Api.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Include="Fixtures\faculty-session.docx" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
 </Project>

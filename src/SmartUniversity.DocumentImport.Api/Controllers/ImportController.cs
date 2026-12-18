@@ -562,7 +562,7 @@ public sealed class ImportController(
             PeriodFrom = from,
             PeriodTo = to,
             CreatedAt = DateTimeOffset.UtcNow,
-            ParserVersion = "1",
+            ParserVersion = "2",
             TeacherLastName = profile.LastName,
             TeacherFirstName = profile.FirstName,
             TeacherMiddleName = profile.MiddleName,

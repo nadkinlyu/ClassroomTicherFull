@@ -11,12 +11,7 @@ public partial class ImportHomeViewModel(DocumentImportApiService api) : Observa
 {
     public IReadOnlyList<TemplateChoice> Templates { get; } =
     [
-        new() { Title = "Определить автоматически", ParserType = null },
-        new() { Title = "Даты", ParserType = "Dated" },
-        new() { Title = "Неделя", ParserType = "Weekly" },
-        new() { Title = "Числитель и знаменатель", ParserType = "Parity" },
-        new() { Title = "Группы по столбцам", ParserType = "ColumnGroups" },
-        new() { Title = "Сессия", ParserType = "Session" }
+        new() { Title = "Сессия факультета", ParserType = "FacultySession" }
     ];
 
     [ObservableProperty] private TemplateChoice? selectedTemplate;
